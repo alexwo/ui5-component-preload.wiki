@@ -9,9 +9,9 @@ https://nodejs.org/en/download/
 1. Create a folder named widgets and add place your components inside it.
 
 1. Register your widgets/components inside openui5_preload.
-*  cwd - path to the component inside widgets folder, for instance widgets/myapp
-*  prefix - the namespace of the component
-*  dest - the location where the component preload will be placed, normally same location as component.js
+ *  cwd - path to the component inside widgets folder, for instance widgets/myapp
+ *  prefix - the namespace of the component
+ *  dest - the location where the component preload will be placed, normally same location as component.js
 
 To run build from command line:
 > npm install grunt-cli -g 
