@@ -1,5 +1,5 @@
 ## To start:
-if you don't have nodejs, install it from :
+if you don't have nodejs yet:
 
 https://nodejs.org/en/download/
 
