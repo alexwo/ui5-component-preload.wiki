@@ -4,7 +4,7 @@
 
 1. Create a folder named widgets and add place your components inside it.
 
-To run build from command line install:
+To run build from command line:
 > npm install grunt-cli -g 
 
 To run build:
