@@ -7,7 +7,7 @@ To run build from command line install:
 > npm install grunt-cli -g 
 
 To run build:
-grunt
+> grunt
 
 
 
