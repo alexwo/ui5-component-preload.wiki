@@ -1,5 +1,3 @@
-Welcome to the ui5-component-preload wiki!
-
 ## To start:
 1. Clone/Download the project and run npm install in its folder dir.
 
