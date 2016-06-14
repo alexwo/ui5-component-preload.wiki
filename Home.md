@@ -1,7 +1,7 @@
 Welcome to the ui5-component-preload wiki!
 
-1. To start:
-Clone/Download the project and run npm install in its folder dir.
+## To start:
+1. Clone/Download the project and run npm install in its folder dir.
 
 1. Download all components / widgets you would like to create the component preload files and place them inside the widgets folder in the project.
 
