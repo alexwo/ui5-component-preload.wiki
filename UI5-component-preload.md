@@ -13,10 +13,10 @@ https://nodejs.org/en/download/
  *  prefix - the namespace of the component
  *  dest - the location where the component preload will be placed, normally same location as component.js
 
-To run build from command line:
+To run build from command line, install:
 > npm install grunt-cli -g 
 
-To run build:
+Run build:
 > grunt
 
 
