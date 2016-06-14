@@ -1,4 +1,8 @@
 ## To start:
+if you don't have nodejs :
+https://nodejs.org/en/download/
+
+
 1. Clone/Download the project and run 
 > npm install
 
